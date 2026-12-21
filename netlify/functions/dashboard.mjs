@@ -6,6 +6,7 @@ const NAMES = {
   "tech-studio": "Tech studio",
   "tech-profile": "Tech company profile",
   "creative-consultancy": "Creative consultancy",
+  pages: "Landing pages",
 };
 const esc = (s) => String(s).replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
 const fmt = (ms) => {
@@ -63,6 +64,15 @@ export default async (req) => {
   const secAgg = {};
   sessions.forEach((s) => { for (const [k, v] of Object.entries(s.sec)) { (secAgg[k] ||= { ms: 0, n: 0 }); secAgg[k].ms += v; secAgg[k].n++; } });
   const count = (arr, f) => { const m = {}; arr.forEach((x) => { const k = f(x); if (k) m[k] = (m[k] || 0) + 1; }); return Object.entries(m).sort((a, b) => b[1] - a[1]).slice(0, 6); };
+  // Organic: visits that started on a search engine or an AI assistant, and what those visits did.
+  const isSearch = (r) => /(^|\.)(google|bing|duckduckgo|yahoo|yandex|ecosia|brave)\.|quicksearchbox/.test(r || "");
+  const isAI = (r) => /chatgpt|openai|perplexity|claude|gemini|copilot/.test(r || "");
+  const act = (list, k) => list.filter((s) => s.acts?.[k]).length;
+  const ai = sessions.filter((s) => isAI(s.ref)), search = sessions.filter((s) => isSearch(s.ref) && !isAI(s.ref));
+  const organic = [...search, ...ai];
+  const pageAgg = {};
+  organic.forEach((s) => Object.keys(s.pages || {}).forEach((k) => (pageAgg[k] = (pageAgg[k] || 0) + 1)));
+  const topPages = Object.entries(pageAgg).sort((a, b) => b[1] - a[1]).slice(0, 12);
   const subSrc = count(subs, (s) => s.source);
   const recent = subs.sort((a, b) => b.ts - a.ts).slice(0, 8);
 
@@ -101,7 +111,14 @@ nav a{color:var(--mut);text-decoration:none;padding:6px 12px;border:1px solid va
 <div class="card kpi"><small>Avg time on site</small><b>${visits ? fmt(totalMs / visits) : "-"}</b><span class="foot">${visits ? ((subs.length / visits) * 100).toFixed(1) : 0}% of visits send a form</span></div>
 <div class="card kpi"><small>Test submissions</small><b>${testSubs.length}</b><span class="foot">QA checks, excluded from the count above</span></div>
 </div>
+<div class="kpis">
+<div class="card kpi"><small>From search engines</small><b>${search.length}</b><span class="foot">visits</span></div>
+<div class="card kpi"><small>From AI assistants</small><b>${ai.length}</b><span class="foot">visits</span></div>
+<div class="card kpi"><small>Booking clicks</small><b>${act(sessions, "book")}</b><span class="foot">${act(organic, "book")} from search and AI</span></div>
+<div class="card kpi"><small>Email clicks and forms</small><b>${act(sessions, "email") + act(sessions, "form")}</b><span class="foot">${act(organic, "email") + act(organic, "form")} from search and AI</span></div>
+</div>
 <div class="grid">
+<div class="card"><h2>Pages opened from search and AI</h2>${bars(topPages)}</div>
 <div class="card"><h2>Where time is spent: sites</h2>${bars(sites.map(([k, v]) => [NAMES[k], v.ms, `${v.vis} visits, avg ${v.vis ? fmt(v.ms / v.vis) : "-"}`]), fmt)}</div>
 <div class="card"><h2>Where time is spent: sections</h2>${bars(secs.map(([k, v]) => { const [s, ...r] = k.split("|"); return [r.join("|"), v.ms, `${NAMES[s]}, avg ${fmt(v.ms / v.n)}`]; }), fmt)}</div>
 <div class="card"><h2>Traffic sources</h2>${bars(count(sessions, (s) => s.ref || "Direct"))}</div>

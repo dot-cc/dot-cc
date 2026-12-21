@@ -10,6 +10,13 @@
     X-Content-Type-Options = "nosniff"
     Referrer-Policy = "strict-origin-when-cross-origin"
 
+# One address for the site: the free Netlify address was a second copy of every page.
+[[redirects]]
+  from = "https://dot-cc.netlify.app/*"
+  to = "https://www.dot-cc.com/:splat"
+  status = 301
+  force = true
+
 # Client questionnaire (AlasilaCX): reachable by link only, kept out of search.
 [[headers]]
   for = "/alasila-cx/*"

@@ -1,16 +1,16 @@
-// People get the interactive site; crawlers and AI tools get the text pages.
+// The studio pages: people get the interactive site; crawlers and AI tools get the text page.
 //
-// The text pages (/tech-studio/, /ar/creative-studio/, /case-studies/..., etc.)
-// exist so search engines and AI assistants can read the site, because the
-// interactive site at / keeps its content inside JavaScript. When a person
-// opens one of those addresses (from Google, ChatGPT, a shared link...), this
-// serves them the interactive site at the same address instead. The script at
-// the top of public/index.html then opens the matching studio in the page's
-// language.
+// The interactive site at / keeps its content inside JavaScript, so the studio
+// pages have a text version that search engines and AI assistants can read.
+// When a person opens one of those addresses, this serves the interactive site
+// at the same address, and the script at the top of public/index.html opens the
+// matching studio in the page's language. Both carry the same content.
 //
-// Google calls this "dynamic rendering" and accepts it as long as both
-// versions carry the same content. They do: the text pages are built from the
-// interactive site's own copy.
+// Changed 2026-12-21: the client results, the case pages, /contact/ and /ar/ are
+// NOT in this list any more. People who clicked an answer in Google got the
+// homepage instead of the answer, and /contact/ showed no form. Those addresses
+// now show everyone the same page (public/assets/site.css). Do not add a page
+// here unless the interactive site opens on that exact content.
 //
 // Anyone can still see a text page by adding ?text=1 to its address.
 //
@@ -56,9 +56,7 @@ export default async (request, context) => {
 
 export const config = {
   path: [
-    "/tech-studio/", "/tech-studio-results/", "/tech-studio-profile/",
-    "/creative-studio/", "/creative-consultancy/", "/contact/", "/case-studies/*",
-    "/ar/", "/ar/tech-studio/", "/ar/tech-studio-results/", "/ar/tech-studio-profile/",
-    "/ar/creative-consultancy/", "/ar/contact/", "/ar/case-studies/*",
+    "/tech-studio/", "/tech-studio-profile/", "/creative-studio/", "/creative-consultancy/",
+    "/ar/tech-studio/", "/ar/tech-studio-profile/", "/ar/creative-consultancy/",
   ],
 };

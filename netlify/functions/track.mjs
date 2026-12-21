@@ -1,6 +1,7 @@
 import { getStore } from "@netlify/blobs";
 
-const SITES = new Set(["door", "creative-studio", "tech-studio", "tech-profile", "creative-consultancy"]);
+const SITES = new Set(["door", "creative-studio", "tech-studio", "tech-profile", "creative-consultancy", "pages"]);
+const ACTS = new Set(["book", "email", "form"]);
 const BOT = /bot|crawl|spider|headless|lighthouse|preview|monitor/i;
 const clip = (s, n) => String(s || "").slice(0, n);
 const num = (v, max) => Math.max(0, Math.min(Number(v) || 0, max));
@@ -32,6 +33,13 @@ export default async (req, context) => {
     const name = `${site}|${clip(rest.join("|"), 50)}`;
     rec.sec[name] = (rec.sec[name] || 0) + num(v, 60000);
   }
+  // Landing pages (public/assets/site.js): which addresses were opened, and which lead actions were taken.
+  for (const [k, v] of Object.entries(d.pages || {})) {
+    rec.pages ||= {};
+    if (!/^\/?[a-z0-9\/-]{1,80}$/.test(k) || (!rec.pages[k] && Object.keys(rec.pages).length >= 40)) continue;
+    rec.pages[k] = (rec.pages[k] || 0) + num(v, 20);
+  }
+  for (const [k, v] of Object.entries(d.acts || {})) if (ACTS.has(k)) { rec.acts ||= {}; rec.acts[k] = (rec.acts[k] || 0) + num(v, 5); }
   await store.setJSON(key, rec);
   return new Response(null, { status: 204 });
 };

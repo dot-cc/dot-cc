@@ -7,15 +7,28 @@
 - Arabic entry point: [https://www.dot-cc.com/ar/](https://www.dot-cc.com/ar/)
 - [dot. creative studio](https://www.dot-cc.com/creative-studio/) / [Arabic](https://www.dot-cc.com/ar/creative-studio/): brand strategy, identity, and advertising campaigns.
 - [dot. tech studio](https://www.dot-cc.com/tech-studio/) / [Arabic](https://www.dot-cc.com/ar/tech-studio/): AI and automation, business systems, data, and rescuing stalled technology projects, for regulated industries such as insurance and payments in Saudi Arabia.
-- [AI enablement](https://www.dot-cc.com/ai-enablement/): one-to-one AI training in Riyadh from dot. tech studio. A four-hour session on the person's own work, in four one-hour blocks (map your week, pick your tools, do the real work, make it stick). They leave with their own tasks done with AI, a short list of tools for their role, saved instructions, and a 30-day plan. For owners and leaders of companies of about 20 to 500 people in Saudi Arabia and the Gulf. Arabic or English. Book a 20-minute call: https://calendar.app.google/obspbWoDW8FZsa4VA . Bigger steps: a two-day team plan, and a company's own system of AI agents.
+- [Private AI training for executives (AI enablement)](https://www.dot-cc.com/ai-enablement/): private one-to-one AI training for executives in Riyadh from dot. tech studio, in Arabic or English. A four-hour session on the person's own work, in four one-hour blocks (map your week, pick your tools, do the real work, make it stick). They leave with their own tasks done with AI, a short list of tools for their role, saved instructions, and a 30-day plan. For owners and leaders of companies of about 20 to 500 people in Saudi Arabia and the Gulf. Arabic or English. Book a 20-minute call: https://calendar.app.google/obspbWoDW8FZsa4VA . Bigger steps: a two-day team plan, and a company's own system of AI agents.
 - [dot. tech studio — company profile](https://www.dot-cc.com/tech-studio-profile/) / [Arabic](https://www.dot-cc.com/ar/tech-studio-profile/): the full company profile for dot. tech studio.
-- [dot. tech studio — client results](https://www.dot-cc.com/tech-studio-results/) / [Arabic](https://www.dot-cc.com/ar/tech-studio-results/): seventeen real, anonymised engagements with the measured before/after numbers.
+- [dot. tech studio — client results](https://www.dot-cc.com/tech-studio-results/) / [Arabic](https://www.dot-cc.com/ar/tech-studio-results/): seventeen anonymised projects our technology lead delivered inside Saudi companies before dot. tech studio, with the measured before/after numbers.
 - [dot. creative consultancy](https://www.dot-cc.com/creative-consultancy/) / [Arabic](https://www.dot-cc.com/ar/creative-consultancy/): a business consultancy with creative solutions — finds what is holding a company back, fixes it, and builds the story to tell about it.
 - [Contact](https://www.dot-cc.com/contact/) / [Arabic](https://www.dot-cc.com/ar/contact/): email, location, and links to all three businesses in one place.
 
+## Services
+
+- [AI training in Riyadh, on your team's own work](https://www.dot-cc.com/ai-training-riyadh/): AI training in Riyadh on your team's own work: one leader for four hours, or a whole team over two days. In Arabic or English. Book a 20-minute call.
+- [تدريب الذكاء الاصطناعي للشركات في الرياض](https://www.dot-cc.com/ar/ai-training-riyadh/): تدريب على الذكاء الاصطناعي في الرياض على أعمال فريقك الفعلية: أربع ساعات لمدير واحد، أو يومان لفريق كامل، بالعربية أو الإنجليزية. احجز مكالمة 20 دقيقة.
+- [AI agents that do real jobs in your company](https://www.dot-cc.com/ai-agents-saudi-arabia/): AI agents for Saudi companies: 3, 5 or 10 agents doing real jobs every day, with a person approving what matters. Start with a two-week map and plan.
+- [وكلاء ذكاء اصطناعي ينجزون أعمالًا حقيقية في شركتك](https://www.dot-cc.com/ar/ai-agents-saudi-arabia/): وكلاء ذكاء اصطناعي للشركات في السعودية: 3 أو 5 أو 10 وكلاء ينجزون أعمالًا حقيقية كل يوم، وموظفك يوافق على ما يهم. نبدأ بخريطة وخطة خلال أسبوعين.
+- [Your IT project has stalled. Here is how to get it moving.](https://www.dot-cc.com/project-rescue-saudi-arabia/): Stalled ERP, failed integration or a vendor that stopped delivering? What to do this week, how we take over, and rescues with the times they took.
+- [Insurance systems in Saudi Arabia: data, claims, rating and deadlines](https://www.dot-cc.com/insurance-systems-saudi-arabia/): Insurance systems work in Saudi Arabia: data migration, Najm and Yaqeen integration, claims, rating engines and regulator deadlines. Eleven cases, measured.
+- [Brand identity in Riyadh, for companies done playing it safe](https://www.dot-cc.com/brand-identity-riyadh/): Brand identity in Riyadh: naming, logo, Arabic and English type, guidelines and launch. More than 20 brands built, from a national airline to a cloud kitchen.
+- [تصميم هوية بصرية للشركات في الرياض](https://www.dot-cc.com/ar/brand-identity-riyadh/): تصميم هوية بصرية في الرياض: التسمية والشعار والخطوط العربية والإنجليزية ودليل الهوية. أكثر من 20 علامة، من ناقل جوي وطني إلى مطبخ سحابي.
+- [What does a brand identity cost in Saudi Arabia?](https://www.dot-cc.com/brand-identity-cost-saudi-arabia/): What a brand identity costs in Saudi Arabia depends on six things. See what moves the price, what to ask for in a quotation, and where not to save money.
+- [كم سعر تصميم هوية بصرية في السعودية؟](https://www.dot-cc.com/ar/brand-identity-cost-saudi-arabia/): سعر تصميم الهوية البصرية في السعودية يعتمد على ستة أمور. تعرّف على ما يرفع السعر أو يخفضه، وما الذي تطلبه في عرض السعر، وأين لا توفّر.
+
 ## Client work, one question per page
 
-Each page answers one question with the measured result from a real dot. tech studio engagement (client names withheld). Arabic versions are under /ar/case-studies/.
+Each page answers one question with the measured result from a project our technology lead delivered inside a Saudi company before dot. tech studio (client names withheld). Arabic versions are under /ar/case-studies/.
 
 - [Can three separate insurance databases be merged into one when the vendor says it is impossible?](https://www.dot-cc.com/case-studies/merge-three-insurance-databases/)
 - [How can ten years of insurance claims be uploaded to the regulator in one weekend?](https://www.dot-cc.com/case-studies/ten-years-of-claims-in-a-weekend/)
