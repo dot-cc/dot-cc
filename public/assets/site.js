@@ -37,3 +37,5 @@
   setTimeout(flush,1500);setInterval(flush,10000);
   document.addEventListener("visibilitychange",function(){if(document.hidden)flush()});addEventListener("pagehide",flush);
 })();
+// AI agents in the browser (WebMCP): four read-only tools, loaded only where the browser supports them.
+if(document.modelContext||navigator.modelContext)import("/assets/agent-tools.js").catch(function(){});

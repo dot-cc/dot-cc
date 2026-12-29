@@ -1,0 +1,43 @@
+{
+ "$schema": "https://static.modelcontextprotocol.io/schemas/v1/server-card.schema.json",
+ "name": "com.dot-cc/website",
+ "title": "dot. website",
+ "version": "1.0.0",
+ "description": "Read-only facts about dot.: services, client results, any page as text, and contact details.",
+ "websiteUrl": "https://www.dot-cc.com/",
+ "icons": [
+  {
+   "src": "https://www.dot-cc.com/apple-touch-icon.png",
+   "mimeType": "image/png"
+  }
+ ],
+ "remotes": [
+  {
+   "type": "streamable-http",
+   "url": "https://www.dot-cc.com/mcp",
+   "supportedProtocolVersions": [
+    "2026-07-28",
+    "2025-11-25",
+    "2025-06-18",
+    "2025-03-26"
+   ]
+  }
+ ],
+ "protocolVersion": "2025-11-25",
+ "serverInfo": {
+  "name": "com.dot-cc/website",
+  "title": "dot. website",
+  "version": "1.0.0"
+ },
+ "transport": {
+  "type": "streamable-http",
+  "endpoint": "https://www.dot-cc.com/mcp"
+ },
+ "capabilities": {
+  "tools": {}
+ },
+ "authentication": {
+  "required": false
+ },
+ "documentationUrl": "https://www.dot-cc.com/llms.txt"
+}

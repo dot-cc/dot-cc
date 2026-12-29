@@ -50,7 +50,7 @@ export default async (request, context) => {
   // Crawlers, AI tools and ?text=1 get the text page. Vary tells caches (and
   // Google) that this address answers differently depending on the user agent.
   const response = await context.next();
-  response.headers.set("vary", "User-Agent");
+  response.headers.set("vary", "Accept, User-Agent");
   return response;
 };
 

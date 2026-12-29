@@ -10,6 +10,34 @@
     X-Content-Type-Options = "nosniff"
     Referrer-Policy = "strict-origin-when-cross-origin"
 
+# For AI agents: the homepage points to its Markdown copy, the site summary and the MCP server card.
+[[headers]]
+  for = "/"
+  [headers.values]
+    Link = '</llms.txt>; rel="describedby"; type="text/plain", </md/index.md>; rel="alternate"; type="text/markdown", </.well-known/mcp/server-card.json>; rel="service-desc"; type="application/json"'
+
+# Markdown copies of the pages (tools/build_agent_files.py). Search engines should list the pages, not the copies.
+[[headers]]
+  for = "/md/*"
+  [headers.values]
+    X-Robots-Tag = "noindex"
+    Access-Control-Allow-Origin = "*"
+
+[[headers]]
+  for = "/md/*.md"
+  [headers.values]
+    Content-Type = "text/markdown; charset=utf-8"
+
+# The card and catalog that announce the MCP server at /mcp (netlify/functions/mcp.mjs).
+[[headers]]
+  for = "/.well-known/*"
+  [headers.values]
+    Access-Control-Allow-Origin = "*"
+    Access-Control-Allow-Methods = "GET"
+    Access-Control-Allow-Headers = "Content-Type, If-None-Match"
+    Access-Control-Expose-Headers = "ETag"
+    Cache-Control = "public, max-age=3600"
+
 # One address for the site: the free Netlify address was a second copy of every page.
 [[redirects]]
   from = "https://dot-cc.netlify.app/*"

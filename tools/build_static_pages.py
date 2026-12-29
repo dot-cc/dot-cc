@@ -990,7 +990,7 @@ def build():
 
     # robots.txt
     open(os.path.join(ROOT, "public", "robots.txt"), "w").write(
-        f"User-agent: *\nAllow: /\n\nSitemap: {DOMAIN}/sitemap.xml\n"
+        f"User-agent: *\nContent-Signal: search=yes, ai-input=yes, ai-train=no\nAllow: /\n\nSitemap: {DOMAIN}/sitemap.xml\n"
     )
     print("wrote public/robots.txt")
 

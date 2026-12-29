@@ -1,4 +1,7 @@
+# How our content may be used (https://contentsignals.org):
+# search engines may list it, AI assistants may read and quote it in answers, AI models may not be trained on it.
 User-agent: *
+Content-Signal: search=yes, ai-input=yes, ai-train=no
 Allow: /
 
 Sitemap: https://www.dot-cc.com/sitemap.xml

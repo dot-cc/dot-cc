@@ -1,0 +1,604 @@
+{
+ "contact": {
+  "name": "dot.",
+  "email": "info@dot-cs.com",
+  "phone": "+966 59 004 4554",
+  "booking": "https://calendar.app.google/obspbWoDW8FZsa4VA",
+  "contact_page": "https://www.dot-cc.com/contact/",
+  "location": "Riyadh, Saudi Arabia",
+  "languages": [
+   "Arabic",
+   "English"
+  ],
+  "calls": "20 minutes on Google Meet, Sunday to Thursday, Riyadh time",
+  "reply_time": "within one working day",
+  "pricing": "Engagements start at 3,750 SAR per month. The exact scope and price are set after an initial conversation."
+ },
+ "pages": [
+  {
+   "path": "/",
+   "url": "https://www.dot-cc.com/",
+   "title": "dot. | creative studio, tech studio and creative consultancy",
+   "description": "dot. in Riyadh: a creative studio for brands, a tech studio for AI and business systems, and a creative consultancy that fixes the business and tells its story.",
+   "language": "en",
+   "kind": "home",
+   "markdown": "/md/index.md"
+  },
+  {
+   "path": "/contact/",
+   "url": "https://www.dot-cc.com/contact/",
+   "title": "Contact dot. | Riyadh, Saudi Arabia",
+   "description": "Get in touch with dot. — creative studio, tech studio and creative consultancy in Riyadh, Saudi Arabia. Engagements start at 3,750 SAR per month.",
+   "language": "en",
+   "kind": "about",
+   "markdown": "/md/contact/index.md"
+  },
+  {
+   "path": "/tech-studio-results/",
+   "url": "https://www.dot-cc.com/tech-studio-results/",
+   "title": "Client results | dot. tech studio, Saudi Arabia",
+   "description": "Seventeen real engagements for insurance, payments, healthcare and manufacturing companies in Saudi Arabia, anonymised by industry, with the numbers behind each one.",
+   "language": "en",
+   "kind": "results",
+   "markdown": "/md/tech-studio-results/index.md"
+  },
+  {
+   "path": "/creative-studio/",
+   "url": "https://www.dot-cc.com/creative-studio/",
+   "title": "dot. creative studio | brand identity & campaigns, Riyadh",
+   "description": "dot. creative studio builds brand strategy, identity and campaigns for companies in Saudi Arabia that are done playing it safe.",
+   "language": "en",
+   "kind": "studio",
+   "markdown": "/md/creative-studio/index.md"
+  },
+  {
+   "path": "/tech-studio/",
+   "url": "https://www.dot-cc.com/tech-studio/",
+   "title": "dot. tech studio | AI, business systems & data, Saudi Arabia",
+   "description": "dot. tech studio puts AI to work, builds business systems, moves and fixes data, and rescues stalled tech projects for companies in Saudi Arabia.",
+   "language": "en",
+   "kind": "studio",
+   "markdown": "/md/tech-studio/index.md"
+  },
+  {
+   "path": "/ai-enablement/",
+   "url": "https://www.dot-cc.com/ai-enablement/",
+   "title": "Private AI training for executives in Riyadh, one to one",
+   "description": "Private one-to-one AI training for executives in Riyadh: four hours on your own work, in Arabic or English. You leave with finished tasks and a 30-day plan.",
+   "language": "en",
+   "kind": "service",
+   "markdown": "/md/ai-enablement/index.md"
+  },
+  {
+   "path": "/tech-studio-profile/",
+   "url": "https://www.dot-cc.com/tech-studio-profile/",
+   "title": "dot. tech studio — company profile | Saudi Arabia",
+   "description": "Company profile: AI and automation, business systems, data, rescue and compliance, and technology leadership for companies in Saudi Arabia.",
+   "language": "en",
+   "kind": "studio",
+   "markdown": "/md/tech-studio-profile/index.md"
+  },
+  {
+   "path": "/creative-consultancy/",
+   "url": "https://www.dot-cc.com/creative-consultancy/",
+   "title": "dot. creative consultancy | business + brand consulting, Riyadh",
+   "description": "dot. is a business consultancy with creative solutions: we find what is holding a company back, fix it, and give the company a story worth telling.",
+   "language": "en",
+   "kind": "studio",
+   "markdown": "/md/creative-consultancy/index.md"
+  },
+  {
+   "path": "/ar/",
+   "url": "https://www.dot-cc.com/ar/",
+   "title": "dot. | ستوديو إبداعي وستوديو تقني واستشارات إبداعية",
+   "description": "دوت. في الرياض: ستوديو إبداعي للعلامات التجارية، وستوديو تقني للذكاء الاصطناعي وأنظمة الأعمال، واستشارات إبداعية تُصلح الشركة وتروي قصتها.",
+   "language": "ar",
+   "kind": "home",
+   "markdown": "/md/ar/index.md"
+  },
+  {
+   "path": "/ar/contact/",
+   "url": "https://www.dot-cc.com/ar/contact/",
+   "title": "تواصل مع dot. | الرياض، المملكة العربية السعودية",
+   "description": "تواصل مع dot. — الاستوديو الإبداعي، والاستوديو التقني، والاستشارات الإبداعية في الرياض، المملكة العربية السعودية. تبدأ المشاريع من 3,750 ريال سعودي شهريًا.",
+   "language": "ar",
+   "kind": "about",
+   "markdown": "/md/ar/contact/index.md"
+  },
+  {
+   "path": "/ar/tech-studio-results/",
+   "url": "https://www.dot-cc.com/ar/tech-studio-results/",
+   "title": "نتائج العملاء | dot. tech studio، السعودية",
+   "description": "سبعة عشر مشروعًا حقيقيًا لشركات تأمين ومدفوعات ورعاية صحية وتصنيع في السعودية، دون ذكر أسماء العملاء، مع الأرقام الفعلية لكل مشروع.",
+   "language": "ar",
+   "kind": "results",
+   "markdown": "/md/ar/tech-studio-results/index.md"
+  },
+  {
+   "path": "/ar/creative-studio/",
+   "url": "https://www.dot-cc.com/ar/creative-studio/",
+   "title": "dot. creative studio | هوية العلامة التجارية والحملات، الرياض",
+   "description": "استوديو dot. الإبداعي يبني استراتيجية العلامة التجارية وهويتها وحملاتها لشركات في السعودية سئمت من اللعب بأمان.",
+   "language": "ar",
+   "kind": "studio",
+   "markdown": "/md/ar/creative-studio/index.md"
+  },
+  {
+   "path": "/ar/tech-studio/",
+   "url": "https://www.dot-cc.com/ar/tech-studio/",
+   "title": "dot. tech studio | الذكاء الاصطناعي وأنظمة الأعمال والبيانات في السعودية",
+   "description": "الذكاء الاصطناعي والأتمتة، لحين يخفق المورّد ويكون الموعد النهائي حقيقيًا.",
+   "language": "ar",
+   "kind": "studio",
+   "markdown": "/md/ar/tech-studio/index.md"
+  },
+  {
+   "path": "/ar/tech-studio-profile/",
+   "url": "https://www.dot-cc.com/ar/tech-studio-profile/",
+   "title": "الملف التعريفي | dot. tech studio",
+   "description": "الملف التعريفي لـ dot. tech studio في الرياض: الذكاء الاصطناعي والأتمتة وأنظمة الأعمال والبيانات وإنقاذ المشاريع لشركات في السعودية.",
+   "language": "ar",
+   "kind": "studio",
+   "markdown": "/md/ar/tech-studio-profile/index.md"
+  },
+  {
+   "path": "/ar/creative-consultancy/",
+   "url": "https://www.dot-cc.com/ar/creative-consultancy/",
+   "title": "استشارات أعمال وعلامة تجارية في الرياض | dot. creative consultancy",
+   "description": "استشارات أعمال وعلامة تجارية في الرياض: نكتشف ما يعيق شركتك ونصلحه بالترتيب الصحيح، ثم نبني القصة التي تستحق أن تُروى.",
+   "language": "ar",
+   "kind": "studio",
+   "markdown": "/md/ar/creative-consultancy/index.md"
+  },
+  {
+   "path": "/case-studies/merge-three-insurance-databases/",
+   "url": "https://www.dot-cc.com/case-studies/merge-three-insurance-databases/",
+   "title": "Merging three insurance databases into one",
+   "description": "The outside vendor had judged it impossible and quoted 8 million US dollars to freeze the data and start fresh. From our technology lead's work in the insurance sector in Saudi Arabia.",
+   "language": "en",
+   "kind": "results",
+   "markdown": "/md/case-studies/merge-three-insurance-databases/index.md"
+  },
+  {
+   "path": "/case-studies/ten-years-of-claims-in-a-weekend/",
+   "url": "https://www.dot-cc.com/case-studies/ten-years-of-claims-in-a-weekend/",
+   "title": "Ten years of claims sent to the regulator in a weekend",
+   "description": "The SAMA deadline was met, removing the company's shutdown risk. From our technology lead's work in the insurance sector in Saudi Arabia.",
+   "language": "en",
+   "kind": "results",
+   "markdown": "/md/case-studies/ten-years-of-claims-in-a-weekend/index.md"
+  },
+  {
+   "path": "/case-studies/fix-insurance-oracle-integration/",
+   "url": "https://www.dot-cc.com/case-studies/fix-insurance-oracle-integration/",
+   "title": "Fixing an insurance core to Oracle EBS integration",
+   "description": "Statement report from two hours to seven seconds. The code has run in production unchanged since 2012. From our technology lead's work in the takaful insurance sector in Saudi Arabia.",
+   "language": "en",
+   "kind": "results",
+   "markdown": "/md/case-studies/fix-insurance-oracle-integration/index.md"
+  },
+  {
+   "path": "/case-studies/reconcile-300-million-sar/",
+   "url": "https://www.dot-cc.com/case-studies/reconcile-300-million-sar/",
+   "title": "Reconciling a SAR 300 million mismatch in seconds",
+   "description": "300 million SAR resolved in 26 seconds, replacing a proposed one-month, four-person vendor engagement. From our technology lead's work in the takaful insurance sector in Saudi Arabia.",
+   "language": "en",
+   "kind": "results",
+   "markdown": "/md/case-studies/reconcile-300-million-sar/index.md"
+  },
+  {
+   "path": "/case-studies/rescue-failing-budgeting-go-live/",
+   "url": "https://www.dot-cc.com/case-studies/rescue-failing-budgeting-go-live/",
+   "title": "Rescuing a failing Hyperion budgeting go-live",
+   "description": "A successful executive presentation within a two-week deadline. From our technology lead's work in the takaful insurance sector in Saudi Arabia.",
+   "language": "en",
+   "kind": "results",
+   "markdown": "/md/case-studies/rescue-failing-budgeting-go-live/index.md"
+  },
+  {
+   "path": "/case-studies/vendor-cannot-deliver-integrations/",
+   "url": "https://www.dot-cc.com/case-studies/vendor-cannot-deliver-integrations/",
+   "title": "When a vendor cannot deliver enterprise integrations",
+   "description": "Each delivered within a one-week window, after each had been allocated three to six months. From our technology lead's work in the takaful insurance sector in Saudi Arabia.",
+   "language": "en",
+   "kind": "results",
+   "markdown": "/md/case-studies/vendor-cannot-deliver-integrations/index.md"
+  },
+  {
+   "path": "/case-studies/migrate-legacy-insurance-system/",
+   "url": "https://www.dot-cc.com/case-studies/migrate-legacy-insurance-system/",
+   "title": "Migrating a legacy insurance system without vendor access",
+   "description": "Extraction to the new system's templates completed in under three weeks. From our technology lead's work in the insurance sector in Saudi Arabia.",
+   "language": "en",
+   "kind": "results",
+   "markdown": "/md/case-studies/migrate-legacy-insurance-system/index.md"
+  },
+  {
+   "path": "/case-studies/automate-motor-claims/",
+   "url": "https://www.dot-cc.com/case-studies/automate-motor-claims/",
+   "title": "Automating motor claims with Najm and Yaqeen",
+   "description": "A 20-minute manual process cut to under two minutes. From our technology lead's work in the insurance sector in Saudi Arabia.",
+   "language": "en",
+   "kind": "results",
+   "markdown": "/md/case-studies/automate-motor-claims/index.md"
+  },
+  {
+   "path": "/case-studies/speed-up-mass-policy-uploads/",
+   "url": "https://www.dot-cc.com/case-studies/speed-up-mass-policy-uploads/",
+   "title": "Why mass policy uploads are slow, and the fix",
+   "description": "From 25 minutes per batch to under 10 seconds, enabling a large production increase in medical policies. From our technology lead's work in the insurance sector in Saudi Arabia.",
+   "language": "en",
+   "kind": "results",
+   "markdown": "/md/case-studies/speed-up-mass-policy-uploads/index.md"
+  },
+  {
+   "path": "/case-studies/claim-status-phone-line/",
+   "url": "https://www.dot-cc.com/case-studies/claim-status-phone-line/",
+   "title": "A self-service claim status line that cuts call load",
+   "description": "Reduced call-centre load. From our technology lead's work in the insurance sector in Saudi Arabia.",
+   "language": "en",
+   "kind": "results",
+   "markdown": "/md/case-studies/claim-status-phone-line/index.md"
+  },
+  {
+   "path": "/case-studies/rating-engine-rank-one/",
+   "url": "https://www.dot-cc.com/case-studies/rating-engine-rank-one/",
+   "title": "A rating engine sped up to rank first on SAMA's aggregator",
+   "description": "Quotation time from 42 seconds to 0.07 seconds. Rank 32 of 34 to rank 1, capturing a dominant share of new sales. From our technology lead's work in the insurance sector in Saudi Arabia.",
+   "language": "en",
+   "kind": "results",
+   "markdown": "/md/case-studies/rating-engine-rank-one/index.md"
+  },
+  {
+   "path": "/case-studies/motor-fraud-rules/",
+   "url": "https://www.dot-cc.com/case-studies/motor-fraud-rules/",
+   "title": "Detecting motor fraud with a rules-based process",
+   "description": "Caught real fraud for the dedicated review team. From our technology lead's work in the insurance sector in Saudi Arabia.",
+   "language": "en",
+   "kind": "results",
+   "markdown": "/md/case-studies/motor-fraud-rules/index.md"
+  },
+  {
+   "path": "/case-studies/find-factory-bottleneck/",
+   "url": "https://www.dot-cc.com/case-studies/find-factory-bottleneck/",
+   "title": "Finding the real bottleneck across six factories",
+   "description": "Welding found as the true bottleneck. Inventory prediction added so purchasing never stalled the line. From our technology lead's work in the manufacturing sector in Saudi Arabia.",
+   "language": "en",
+   "kind": "results",
+   "markdown": "/md/case-studies/find-factory-bottleneck/index.md"
+  },
+  {
+   "path": "/case-studies/payroll-report-18-hours-to-16-seconds/",
+   "url": "https://www.dot-cc.com/case-studies/payroll-report-18-hours-to-16-seconds/",
+   "title": "Payroll for 10,000 staff: 18 hours to 16 seconds",
+   "description": "From 18 hours to 16 seconds. From our technology lead's work in the manufacturing sector in Saudi Arabia.",
+   "language": "en",
+   "kind": "results",
+   "markdown": "/md/case-studies/payroll-report-18-hours-to-16-seconds/index.md"
+  },
+  {
+   "path": "/case-studies/upload-750000-policies-in-a-day/",
+   "url": "https://www.dot-cc.com/case-studies/upload-750000-policies-in-a-day/",
+   "title": "Uploading 750,000 motor policies in one day",
+   "description": "More than 750,000 motor policies uploaded under a single-day deadline. From our technology lead's work in the insurance sector in Saudi Arabia.",
+   "language": "en",
+   "kind": "results",
+   "markdown": "/md/case-studies/upload-750000-policies-in-a-day/index.md"
+  },
+  {
+   "path": "/case-studies/independent-hospital-financial-audit/",
+   "url": "https://www.dot-cc.com/case-studies/independent-hospital-financial-audit/",
+   "title": "A hospital audit that recovers unbilled amounts",
+   "description": "An estimated 250 million SAR in unbilled and improperly handled amounts recovered. From our technology lead's work in the healthcare sector in Saudi Arabia.",
+   "language": "en",
+   "kind": "results",
+   "markdown": "/md/case-studies/independent-hospital-financial-audit/index.md"
+  },
+  {
+   "path": "/case-studies/payments-licensing-architecture/",
+   "url": "https://www.dot-cc.com/case-studies/payments-licensing-architecture/",
+   "title": "Preparing a payments architecture for a SAMA licence",
+   "description": "Used to pass the SAMA technical audit and secure the financial services licence and investment. From our technology lead's work in the payments sector in Saudi Arabia.",
+   "language": "en",
+   "kind": "results",
+   "markdown": "/md/case-studies/payments-licensing-architecture/index.md"
+  },
+  {
+   "path": "/ar/case-studies/merge-three-insurance-databases/",
+   "url": "https://www.dot-cc.com/ar/case-studies/merge-three-insurance-databases/",
+   "title": "هل يمكن دمج ثلاث قواعد بيانات تأمين في مخطط واحد حين يعتبر المورّد ذلك مستحيلًا؟",
+   "description": "كان المورّد الخارجي قد حكم باستحالته، وقدّم عرضًا بقيمة 8 ملايين دولار أمريكي لتجميد البيانات والبدء من جديد. من عمل قائدنا التقني لشركة في قطاع التأمين في السعودية.",
+   "language": "ar",
+   "kind": "results",
+   "markdown": "/md/ar/case-studies/merge-three-insurance-databases/index.md"
+  },
+  {
+   "path": "/ar/case-studies/ten-years-of-claims-in-a-weekend/",
+   "url": "https://www.dot-cc.com/ar/case-studies/ten-years-of-claims-in-a-weekend/",
+   "title": "كيف تُرفع عشر سنوات من مطالبات التأمين إلى الجهة التنظيمية في عطلة نهاية أسبوع؟",
+   "description": "تم الالتزام بموعد البنك المركزي السعودي، وزال خطر إيقاف الشركة. من عمل قائدنا التقني لشركة في قطاع التأمين في السعودية.",
+   "language": "ar",
+   "kind": "results",
+   "markdown": "/md/ar/case-studies/ten-years-of-claims-in-a-weekend/index.md"
+  },
+  {
+   "path": "/ar/case-studies/fix-insurance-oracle-integration/",
+   "url": "https://www.dot-cc.com/ar/case-studies/fix-insurance-oracle-integration/",
+   "title": "كيف يُصلح تكامل معيب بين نظام التأمين الأساسي وOracle E-Business Suite؟",
+   "description": "تقرير الكشف انخفض من ساعتين إلى سبع ثوانٍ. والشيفرة تعمل في بيئة الإنتاج دون تعديل منذ 2012. من عمل قائدنا التقني لشركة في قطاع التأمين التكافلي في السعودية.",
+   "language": "ar",
+   "kind": "results",
+   "markdown": "/md/ar/case-studies/fix-insurance-oracle-integration/index.md"
+  },
+  {
+   "path": "/ar/case-studies/reconcile-300-million-sar/",
+   "url": "https://www.dot-cc.com/ar/case-studies/reconcile-300-million-sar/",
+   "title": "كيف تُسوّى فروقات بين الفواتير والمقبوضات بقيمة 300 مليون ريال خلال ثوانٍ؟",
+   "description": "حُلّ فرق 300 مليون ريال في 26 ثانية، بدلًا من مهمة اقترحها مورّد لمدة شهر بأربعة أشخاص. من عمل قائدنا التقني لشركة في قطاع التأمين التكافلي في السعودية.",
+   "language": "ar",
+   "kind": "results",
+   "markdown": "/md/ar/case-studies/reconcile-300-million-sar/index.md"
+  },
+  {
+   "path": "/ar/case-studies/rescue-failing-budgeting-go-live/",
+   "url": "https://www.dot-cc.com/ar/case-studies/rescue-failing-budgeting-go-live/",
+   "title": "هل يمكن إنقاذ إطلاق نظام موازنات متعثّر دون رخصة تكامل؟",
+   "description": "عرض ناجح أمام الإدارة التنفيذية ضمن مهلة أسبوعين. من عمل قائدنا التقني لشركة في قطاع التأمين التكافلي في السعودية.",
+   "language": "ar",
+   "kind": "results",
+   "markdown": "/md/ar/case-studies/rescue-failing-budgeting-go-live/index.md"
+  },
+  {
+   "path": "/ar/case-studies/vendor-cannot-deliver-integrations/",
+   "url": "https://www.dot-cc.com/ar/case-studies/vendor-cannot-deliver-integrations/",
+   "title": "ماذا تفعل إذا عجز المورّد عن تسليم تكاملات مؤسسية مُنحت لها شهور؟",
+   "description": "سُلّم كلٌّ منها خلال أسبوع واحد، بعد أن خُصّص لكلٍّ منها من ثلاثة إلى ستة أشهر. من عمل قائدنا التقني لشركة في قطاع التأمين التكافلي في السعودية.",
+   "language": "ar",
+   "kind": "results",
+   "markdown": "/md/ar/case-studies/vendor-cannot-deliver-integrations/index.md"
+  },
+  {
+   "path": "/ar/case-studies/migrate-legacy-insurance-system/",
+   "url": "https://www.dot-cc.com/ar/case-studies/migrate-legacy-insurance-system/",
+   "title": "كيف تُرحَّل منظومة تأمين قديمة حين لا يمنحك المورّد إمكانية الوصول؟",
+   "description": "اكتمل الاستخراج إلى قوالب النظام الجديد في أقل من ثلاثة أسابيع. من عمل قائدنا التقني لشركة في قطاع التأمين في السعودية.",
+   "language": "ar",
+   "kind": "results",
+   "markdown": "/md/ar/case-studies/migrate-legacy-insurance-system/index.md"
+  },
+  {
+   "path": "/ar/case-studies/automate-motor-claims/",
+   "url": "https://www.dot-cc.com/ar/case-studies/automate-motor-claims/",
+   "title": "كيف تؤتمت مطالبات المركبات بالربط مع نجم ويقين؟",
+   "description": "عملية يدوية مدتها 20 دقيقة أصبحت أقل من دقيقتين. من عمل قائدنا التقني لشركة في قطاع التأمين في السعودية.",
+   "language": "ar",
+   "kind": "results",
+   "markdown": "/md/ar/case-studies/automate-motor-claims/index.md"
+  },
+  {
+   "path": "/ar/case-studies/speed-up-mass-policy-uploads/",
+   "url": "https://www.dot-cc.com/ar/case-studies/speed-up-mass-policy-uploads/",
+   "title": "لماذا يبطؤ الرفع الجماعي للوثائق، وكيف يُسرَّع؟",
+   "description": "من 25 دقيقة للدفعة إلى أقل من 10 ثوانٍ، ما أتاح زيادة كبيرة في إنتاج وثائق التأمين الطبي. من عمل قائدنا التقني لشركة في قطاع التأمين في السعودية.",
+   "language": "ar",
+   "kind": "results",
+   "markdown": "/md/ar/case-studies/speed-up-mass-policy-uploads/index.md"
+  },
+  {
+   "path": "/ar/case-studies/claim-status-phone-line/",
+   "url": "https://www.dot-cc.com/ar/case-studies/claim-status-phone-line/",
+   "title": "هل يخفّف خط آلي للاستعلام عن المطالبات الضغط على مركز الاتصال؟",
+   "description": "خفّف الضغط على مركز الاتصال. من عمل قائدنا التقني لشركة في قطاع التأمين في السعودية.",
+   "language": "ar",
+   "kind": "results",
+   "markdown": "/md/ar/case-studies/claim-status-phone-line/index.md"
+  },
+  {
+   "path": "/ar/case-studies/rating-engine-rank-one/",
+   "url": "https://www.dot-cc.com/ar/case-studies/rating-engine-rank-one/",
+   "title": "كيف يُسرَّع محرّك تسعير التأمين ليتصدّر منصة مقارنة الأسعار في ساما؟",
+   "description": "زمن عرض السعر من 42 ثانية إلى 0.07 ثانية. ومن المرتبة 32 من 34 إلى المرتبة الأولى، مع حصة مهيمنة من المبيعات الجديدة. من عمل قائدنا التقني لشركة في قطاع التأمين في السعودية.",
+   "language": "ar",
+   "kind": "results",
+   "markdown": "/md/ar/case-studies/rating-engine-rank-one/index.md"
+  },
+  {
+   "path": "/ar/case-studies/motor-fraud-rules/",
+   "url": "https://www.dot-cc.com/ar/case-studies/motor-fraud-rules/",
+   "title": "كيف تُكشف حالات احتيال المركبات بقواعد منطقية؟",
+   "description": "كشفت حالات احتيال حقيقية لفريق المراجعة المختص. من عمل قائدنا التقني لشركة في قطاع التأمين في السعودية.",
+   "language": "ar",
+   "kind": "results",
+   "markdown": "/md/ar/case-studies/motor-fraud-rules/index.md"
+  },
+  {
+   "path": "/ar/case-studies/find-factory-bottleneck/",
+   "url": "https://www.dot-cc.com/ar/case-studies/find-factory-bottleneck/",
+   "title": "كيف تجد عنق الزجاجة الحقيقي في مصنع بستة مواقع؟",
+   "description": "تبيّن أن اللحام هو عنق الزجاجة الحقيقي. وأُضيف التنبؤ بالمخزون حتى لا تتسبب المشتريات في توقف خط الإنتاج. من عمل قائدنا التقني لشركة في قطاع التصنيع في السعودية.",
+   "language": "ar",
+   "kind": "results",
+   "markdown": "/md/ar/case-studies/find-factory-bottleneck/index.md"
+  },
+  {
+   "path": "/ar/case-studies/payroll-report-18-hours-to-16-seconds/",
+   "url": "https://www.dot-cc.com/ar/case-studies/payroll-report-18-hours-to-16-seconds/",
+   "title": "كيف يُختصر تقرير رواتب لأكثر من 10,000 موظف من 18 ساعة إلى 16 ثانية؟",
+   "description": "من 18 ساعة إلى 16 ثانية. من عمل قائدنا التقني لشركة في قطاع التصنيع في السعودية.",
+   "language": "ar",
+   "kind": "results",
+   "markdown": "/md/ar/case-studies/payroll-report-18-hours-to-16-seconds/index.md"
+  },
+  {
+   "path": "/ar/case-studies/upload-750000-policies-in-a-day/",
+   "url": "https://www.dot-cc.com/ar/case-studies/upload-750000-policies-in-a-day/",
+   "title": "كيف تُرفع 750,000 وثيقة مركبات في يوم واحد؟",
+   "description": "رفع أكثر من 750,000 وثيقة تأمين مركبات ضمن مهلة يوم واحد. من عمل قائدنا التقني لشركة في قطاع التأمين في السعودية.",
+   "language": "ar",
+   "kind": "results",
+   "markdown": "/md/ar/case-studies/upload-750000-policies-in-a-day/index.md"
+  },
+  {
+   "path": "/ar/case-studies/independent-hospital-financial-audit/",
+   "url": "https://www.dot-cc.com/ar/case-studies/independent-hospital-financial-audit/",
+   "title": "هل يمكن للتدقيق المالي المستقل أن يسترد مبالغ غير مفوترة في مستشفى؟",
+   "description": "استرداد مبالغ غير مفوترة أو أُسيء التعامل معها تُقدَّر بـ 250 مليون ريال. من عمل قائدنا التقني لشركة في قطاع الرعاية الصحية في السعودية.",
+   "language": "ar",
+   "kind": "results",
+   "markdown": "/md/ar/case-studies/independent-hospital-financial-audit/index.md"
+  },
+  {
+   "path": "/ar/case-studies/payments-licensing-architecture/",
+   "url": "https://www.dot-cc.com/ar/case-studies/payments-licensing-architecture/",
+   "title": "كيف تُعدّ شركة مدفوعات بنيتها للتدقيق التقني لساما والترخيص؟",
+   "description": "استُخدمت لاجتياز التدقيق التقني للبنك المركزي السعودي والحصول على ترخيص الخدمات المالية والاستثمار. من عمل قائدنا التقني لشركة في قطاع المدفوعات في السعودية.",
+   "language": "ar",
+   "kind": "results",
+   "markdown": "/md/ar/case-studies/payments-licensing-architecture/index.md"
+  },
+  {
+   "path": "/case-studies/",
+   "url": "https://www.dot-cc.com/case-studies/",
+   "title": "17 client results: insurance, payments, factories",
+   "description": "Seventeen projects by our technology lead inside Saudi companies, each answering one question with the measured result. Client names withheld.",
+   "language": "en",
+   "kind": "results",
+   "markdown": "/md/case-studies/index.md"
+  },
+  {
+   "path": "/ar/case-studies/",
+   "url": "https://www.dot-cc.com/ar/case-studies/",
+   "title": "17 نتيجة لعملاء في التأمين والمدفوعات والمصانع",
+   "description": "سبعة عشر مشروعًا نفّذها قائدنا التقني داخل شركات سعودية، كل صفحة تجيب عن سؤال واحد بالنتيجة المقاسة. أسماء العملاء محجوبة.",
+   "language": "ar",
+   "kind": "results",
+   "markdown": "/md/ar/case-studies/index.md"
+  },
+  {
+   "path": "/ai-training-riyadh/",
+   "url": "https://www.dot-cc.com/ai-training-riyadh/",
+   "title": "AI training in Riyadh for leaders and company teams",
+   "description": "AI training in Riyadh on your team's own work: one leader for four hours, or a whole team over two days. In Arabic or English. Book a 20-minute call.",
+   "language": "en",
+   "kind": "service",
+   "markdown": "/md/ai-training-riyadh/index.md"
+  },
+  {
+   "path": "/ar/ai-training-riyadh/",
+   "url": "https://www.dot-cc.com/ar/ai-training-riyadh/",
+   "title": "تدريب الذكاء الاصطناعي للشركات والمدراء في الرياض",
+   "description": "تدريب على الذكاء الاصطناعي في الرياض على أعمال فريقك الفعلية: أربع ساعات لمدير واحد، أو يومان لفريق كامل، بالعربية أو الإنجليزية. احجز مكالمة 20 دقيقة.",
+   "language": "ar",
+   "kind": "service",
+   "markdown": "/md/ar/ai-training-riyadh/index.md"
+  },
+  {
+   "path": "/ai-agents-saudi-arabia/",
+   "url": "https://www.dot-cc.com/ai-agents-saudi-arabia/",
+   "title": "AI agents and automation for companies in Saudi Arabia",
+   "description": "AI agents for Saudi companies: 3, 5 or 10 agents doing real jobs every day, with a person approving what matters. Start with a two-week map and plan.",
+   "language": "en",
+   "kind": "service",
+   "markdown": "/md/ai-agents-saudi-arabia/index.md"
+  },
+  {
+   "path": "/ar/ai-agents-saudi-arabia/",
+   "url": "https://www.dot-cc.com/ar/ai-agents-saudi-arabia/",
+   "title": "وكلاء الذكاء الاصطناعي وأتمتة الأعمال للشركات",
+   "description": "وكلاء ذكاء اصطناعي للشركات في السعودية: 3 أو 5 أو 10 وكلاء ينجزون أعمالًا حقيقية كل يوم، وموظفك يوافق على ما يهم. نبدأ بخريطة وخطة خلال أسبوعين.",
+   "language": "ar",
+   "kind": "service",
+   "markdown": "/md/ar/ai-agents-saudi-arabia/index.md"
+  },
+  {
+   "path": "/project-rescue-saudi-arabia/",
+   "url": "https://www.dot-cc.com/project-rescue-saudi-arabia/",
+   "title": "IT project rescue in Saudi Arabia: stalled ERP and systems",
+   "description": "Stalled ERP, failed integration or a vendor that stopped delivering? What to do this week, how we take over, and rescues with the times they took.",
+   "language": "en",
+   "kind": "service",
+   "markdown": "/md/project-rescue-saudi-arabia/index.md"
+  },
+  {
+   "path": "/insurance-systems-saudi-arabia/",
+   "url": "https://www.dot-cc.com/insurance-systems-saudi-arabia/",
+   "title": "Insurance IT in Saudi Arabia: migration, claims, rating",
+   "description": "Insurance systems work in Saudi Arabia: data migration, Najm and Yaqeen integration, claims, rating engines and regulator deadlines. Eleven cases, measured.",
+   "language": "en",
+   "kind": "service",
+   "markdown": "/md/insurance-systems-saudi-arabia/index.md"
+  },
+  {
+   "path": "/brand-identity-riyadh/",
+   "url": "https://www.dot-cc.com/brand-identity-riyadh/",
+   "title": "Brand identity studio in Riyadh: name, logo and system",
+   "description": "Brand identity in Riyadh: naming, logo, Arabic and English type, guidelines and launch. More than 20 brands built, from a national airline to a cloud kitchen.",
+   "language": "en",
+   "kind": "service",
+   "markdown": "/md/brand-identity-riyadh/index.md"
+  },
+  {
+   "path": "/ar/brand-identity-riyadh/",
+   "url": "https://www.dot-cc.com/ar/brand-identity-riyadh/",
+   "title": "تصميم هوية بصرية للشركات في الرياض",
+   "description": "تصميم هوية بصرية في الرياض: التسمية والشعار والخطوط العربية والإنجليزية ودليل الهوية. أكثر من 20 علامة، من ناقل جوي وطني إلى مطبخ سحابي.",
+   "language": "ar",
+   "kind": "service",
+   "markdown": "/md/ar/brand-identity-riyadh/index.md"
+  },
+  {
+   "path": "/brand-identity-cost-saudi-arabia/",
+   "url": "https://www.dot-cc.com/brand-identity-cost-saudi-arabia/",
+   "title": "Brand identity cost in Saudi Arabia: what changes the price",
+   "description": "What a brand identity costs in Saudi Arabia depends on six things. See what moves the price, what to ask for in a quotation, and where not to save money.",
+   "language": "en",
+   "kind": "service",
+   "markdown": "/md/brand-identity-cost-saudi-arabia/index.md"
+  },
+  {
+   "path": "/ar/brand-identity-cost-saudi-arabia/",
+   "url": "https://www.dot-cc.com/ar/brand-identity-cost-saudi-arabia/",
+   "title": "سعر تصميم هوية بصرية في السعودية: ما الذي يغيّره؟",
+   "description": "سعر تصميم الهوية البصرية في السعودية يعتمد على ستة أمور. تعرّف على ما يرفع السعر أو يخفضه، وما الذي تطلبه في عرض السعر، وأين لا توفّر.",
+   "language": "ar",
+   "kind": "service",
+   "markdown": "/md/ar/brand-identity-cost-saudi-arabia/index.md"
+  },
+  {
+   "path": "/about/",
+   "url": "https://www.dot-cc.com/about/",
+   "title": "About dot. | creative, tech and consultancy in Riyadh",
+   "description": "dot. is one team with three studios: creative, tech and creative consultancy. Who we are, how we work, what it costs and how to reach us.",
+   "language": "en",
+   "kind": "about",
+   "markdown": "/md/about/index.md"
+  },
+  {
+   "path": "/ar/about/",
+   "url": "https://www.dot-cc.com/ar/about/",
+   "title": "عن dot. | ستوديو إبداعي وتقني واستشارات في الرياض",
+   "description": "dot. فريق واحد في ثلاثة استوديوهات: إبداعي وتقني واستشارات إبداعية. من نحن، وكيف نعمل، وكم تبلغ التكلفة، وكيف تتواصل معنا.",
+   "language": "ar",
+   "kind": "about",
+   "markdown": "/md/ar/about/index.md"
+  },
+  {
+   "path": "/terms/",
+   "url": "https://www.dot-cc.com/terms/",
+   "title": "Terms of use",
+   "description": "The terms for using dot-cc.com, in plain words: what the information is for, how our content may be used, and how to reach us.",
+   "language": "en",
+   "kind": "about",
+   "markdown": "/md/terms/index.md"
+  },
+  {
+   "path": "/ar/terms/",
+   "url": "https://www.dot-cc.com/ar/terms/",
+   "title": "شروط الاستخدام",
+   "description": "شروط استخدام موقع dot-cc.com بكلمات واضحة: الغرض من المعلومات، وكيف يمكن استخدام محتوانا، وكيف تتواصل معنا.",
+   "language": "ar",
+   "kind": "about",
+   "markdown": "/md/ar/terms/index.md"
+  }
+ ]
+}
