@@ -9,6 +9,21 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 DOMAIN = "https://www.dot-cc.com"
 BOOK = "https://calendar.app.google/obspbWoDW8FZsa4VA"
 MAIL = "info@dot-cs.com"
+PHONE = "+966590044554"
+PHONE_TEXT = "+966 59 004 4554"
+# The one description of the company for search engines and AI tools (homepage, contact and about pages).
+ORG = {
+    "@type": "Organization", "@id": f"{DOMAIN}/#org", "name": "dot.", "alternateName": "dot. group", "url": f"{DOMAIN}/",
+    "logo": f"{DOMAIN}/logo.png", "image": f"{DOMAIN}/og/dot.png",
+    "description": "dot. is a Riyadh-based group of three businesses: a creative studio, a tech studio and a creative consultancy. Engagements start at 3,750 SAR per month.",
+    "email": MAIL, "telephone": PHONE,
+    "address": {"@type": "PostalAddress", "addressLocality": "Riyadh", "addressCountry": "SA"},
+    "areaServed": "Saudi Arabia", "knowsLanguage": ["en", "ar"],
+    "contactPoint": {"@type": "ContactPoint", "email": MAIL, "telephone": PHONE, "contactType": "sales", "areaServed": "SA", "availableLanguage": ["English", "Arabic"]},
+    "sameAs": ["https://www.linkedin.com/company/101929648", "https://www.instagram.com/dot_creativestudio_/", "https://www.behance.net/dot-cs"],
+    "department": [{"@type": "Organization", "name": f"dot. {n}", "url": f"{DOMAIN}/{s}/"} for n, s in
+                   (("creative studio", "creative-studio"), ("tech studio", "tech-studio"), ("creative consultancy", "creative-consultancy"))],
+}
 LOGO = open(os.path.join(ROOT, "tools", "dot-wordmark-white.svg"), encoding="utf-8").read().strip().replace('fill="#00F4CB"', 'class="d"')
 
 T = {
@@ -45,9 +60,9 @@ FOOT = {
 }
 MORE = {
     "en": [("tech-studio", "dot. tech studio"), ("creative-studio", "dot. creative studio"), ("creative-consultancy", "dot. creative consultancy"),
-           ("tech-studio-profile", "Tech studio profile"), ("tech-studio-results", "Client results"), ("case-studies", "All case answers"), ("contact", "Contact")],
+           ("tech-studio-profile", "Tech studio profile"), ("tech-studio-results", "Client results"), ("case-studies", "All case answers"), ("about", "About dot."), ("contact", "Contact"), ("terms", "Terms of use")],
     "ar": [("tech-studio", "dot. tech studio"), ("creative-studio", "dot. creative studio"), ("creative-consultancy", "dot. creative consultancy"),
-           ("tech-studio-profile", "ملف الستوديو التقني"), ("tech-studio-results", "نتائج العملاء"), ("case-studies", "كل دراسات الحالة"), ("contact", "تواصل معنا")],
+           ("tech-studio-profile", "ملف الستوديو التقني"), ("tech-studio-results", "نتائج العملاء"), ("case-studies", "كل دراسات الحالة"), ("about", "عن dot."), ("contact", "تواصل معنا"), ("terms", "شروط الاستخدام")],
 }
 # Pages the service builder is currently holding back (see build_service_pages.py): never link to them.
 HELD = set()

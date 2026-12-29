@@ -22,8 +22,13 @@ for u in urls:
     for h in set(re.findall(r'(?:href|src)="((?:https://www\.dot-cc\.com)?/[^"#?]*)', s)):
         h = h.replace(D, ""); f = R + h + ("index.html" if h.endswith("/") else "")
         if not os.path.exists(f): b("broken link " + h)
-    if u != D + "/":
+    if u != D + "/" and "/terms/" not in u:
         if "calendar.app.google" not in s and "creative-consultancy" not in u: b("no booking link")
         if "formsubmit.co" not in s: b("no form")
         if "/assets/site.js" not in s: b("no lead tracking")
+# The files AI agents read must match the pages.
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import build_agent_files as agents
+for f, t in agents.files().items():
+    if not os.path.exists(R + "/" + f) or open(R + "/" + f, encoding="utf-8").read() != t: bad.append(f"/{f}: older than the page, run tools/build_agent_files.py")
 print(f"{len(urls)} pages, {len(bad)} problems"); print("\n".join(bad)); sys.exit(bool(bad))

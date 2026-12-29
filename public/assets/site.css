@@ -101,6 +101,7 @@ details p{max-width:700px}
 /* phone: the call button stays in reach */
 .stick{display:none}
 @media(max-width:1120px){.bar nav{display:none}.bar .logo{margin-inline-end:auto}}
+@media(min-width:861px) and (max-width:1200px){.hero .in>*{max-width:min(820px,100% - 280px)}} /* first-screen text stays clear of the circle */
 @media(max-width:860px){
   .bar .in{gap:18px}.bar .btn .l{display:none}.bar .btn .s{display:inline}
   .hero .in{padding:36px 0 120px}

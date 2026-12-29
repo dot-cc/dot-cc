@@ -48,6 +48,11 @@ Each page answers one question with the measured result from a project our techn
 - [Can an independent financial audit recover unbilled amounts at a hospital?](https://www.dot-cc.com/case-studies/independent-hospital-financial-audit/)
 - [How does a payments company prepare its architecture for a SAMA technical audit and licence?](https://www.dot-cc.com/case-studies/payments-licensing-architecture/)
 
+## About and terms
+
+- [About dot.](https://www.dot-cc.com/about/) / [Arabic](https://www.dot-cc.com/ar/about/): dot. is one team with three studios: creative, tech and creative consultancy. Who we are, how we work, what it costs and how to reach us.
+- [Terms of use](https://www.dot-cc.com/terms/) / [Arabic](https://www.dot-cc.com/ar/terms/): The terms for using dot-cc.com, in plain words: what the information is for, how our content may be used, and how to reach us.
+
 ## Pricing
 
 Engagements across all three businesses start at 3,750 SAR per month. Exact scope and price are set after an initial conversation.
@@ -55,9 +60,15 @@ Engagements across all three businesses start at 3,750 SAR per month. Exact scop
 ## Contact
 
 - Email: info@dot-cs.com
+- Phone: +966 59 004 4554
+- Book a 20-minute call: https://calendar.app.google/obspbWoDW8FZsa4VA
 - Location: Riyadh, Saudi Arabia
 - Website: https://www.dot-cc.com
 
 ## Notes for automated readers
 
 Each business above has its own page with full detail; the homepage (https://www.dot-cc.com/) is an interactive front door that links to all of them.
+
+- Markdown: ask for any page with `Accept: text/markdown`, or read the copies listed in https://www.dot-cc.com/md/index.json .
+- MCP server (read-only, no sign-in): https://www.dot-cc.com/mcp with four tools: list services, search pages, read a page, get contact details. Its card: https://www.dot-cc.com/.well-known/mcp/server-card.json
+- Use of content: search engines may list it and AI assistants may read and quote it with a link. Please do not train AI models on it. Terms: https://www.dot-cc.com/terms/

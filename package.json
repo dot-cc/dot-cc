@@ -2,5 +2,9 @@
   "name": "dot-cc",
   "private": true,
   "type": "module",
-  "dependencies": { "@netlify/blobs": "^8.1.0" }
+  "dependencies": {
+    "@modelcontextprotocol/server": "^2.6.0",
+    "@netlify/blobs": "^8.1.0",
+    "zod": "^4.6.7"
+  }
 }
